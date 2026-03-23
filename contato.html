@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Contato</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<nav>
+  <a href="index.html">Início</a>
+  <a href="sobre.html">Sobre mim</a>
+  <a href="formacao.html">Formação</a>
+  <a href="portfolio.html">Portfólio</a>
+  <a href="contato.html">Contato</a>
+ 
+</nav>
+
+<section class="fade">
+  <h1>Contato</h1>
+
+  <form onsubmit="enviarMensagem(event)">
+    <input type="text" placeholder="Seu nome" required >
+    <input type="email" placeholder="Seu email" required>
+    <br><br>
+    <textarea placeholder="Mensagem" required></textarea>
+    <button type="submit">Enviar</button>
+  </form>
+
+  <p id="msg"></p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
